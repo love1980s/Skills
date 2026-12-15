@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "read_scope": {
+    "include_default_inbox_tree": true,
+    "include_sent_items_context": true,
+    "custom_folder_paths": []
+  },
+  "tag_write_scope": {
+    "include_default_inbox_tree": true,
+    "custom_folder_paths": []
+  },
+  "excluded_default_folders": [
+    "Drafts",
+    "Outbox",
+    "Deleted Items",
+    "Junk Email",
+    "Sync Issues",
+    "RSS Feeds"
+  ]
+}

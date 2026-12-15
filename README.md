@@ -38,6 +38,12 @@
 - **功能**：从 aihot.virxact.com 免 API key 实时获取并自动整理精选的模型/产品/行业/论文/技巧动态为中文资讯简报。
 - **目录**：`aihot/`
 
+### 📧 outlook-email-digest (Outlook 邮件摘要与 AI 自动打标)
+基于本地 Windows Outlook COM 的邮件智能摘要、安全 AI 分类打标与审计回滚技能，支持定时低 Token 增量模式。
+- **功能**：增量采集未读/未打标邮件、无新邮件自动短路（`NO_NEW_MAIL`）、精简索引输入（`mail_compact.json`）、确定性输出展开与校验（`build_outputs.py` / `finalize_run.ps1`）、安全分类写入（保留用户原有分类）与一键审计回滚。
+- **核心依赖**：Windows 本地 Outlook 客户端、`pywin32`（见 `requirements.txt`）。
+- **目录**：`outlook-email-digest/`
+
 ## 部署说明
 将对应技能文件夹复制到 Agent 软件指定的技能目录即可。
 
