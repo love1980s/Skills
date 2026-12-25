@@ -44,6 +44,12 @@
 - **核心依赖**：Windows 本地 Outlook 客户端、`pywin32`（见 `requirements.txt`）。
 - **目录**：`outlook-email-digest/`
 
+### 🎯 tianxi-prd-grill (AI Agent PRD 深度拷问与飞书动态基线评审)
+采用“静态壳（Skill） + 动态核（飞书云文档活页）”架构的跨 Agent 通用 PRD 评审技能，适配 Codex、豆包工作、天禧、Antigravity。
+- **功能**：通过飞书 CLI（可配合同仓库 `lark-cli-helper`）或豆包工作原生飞书能力初始化角色、负责业务与源文档，自动沉淀并定时刷新飞书《动态评审基线与红线活页》；以“犀利高管 + 资深 Agent 产品架构师”双视角一次一题穿透审查场景真伪、端边云分工与 `HarnessTax` 成本、跨端断联现实、Harness 可控可信兜底、Skill 治理及 Go/No-Go 过关门禁。
+- **隐私安全**：仓库内仅保留脱敏方法论与模板，内部业务基线、指标与定制红线均保存在用户私有飞书云文档与本机 Profile（`~/.tianxi-prd-grill/profile.json`）中。
+- **目录**：`tianxi-prd-grill/`
+
 ## 部署说明
 将对应技能文件夹复制到 Agent 软件指定的技能目录即可。
 
